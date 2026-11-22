@@ -1,8 +1,8 @@
 class Prpr < Formula
   desc "Review GitHub PRs and local Jujutsu changes"
   homepage "https://github.com/omihirofumi/prpr"
-  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.28.0.tar.gz"
-  sha256 "5ab3855927ae5acea8de2e43be7d9a803043bf4caddb8317d865aeb8a4a81dcf"
+  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.28.1.tar.gz"
+  sha256 "831fddbad3b4758b291ad125d85f2fc6a1f4ac49430be7ebd068618724044af3"
   license "MIT"
 
   depends_on "rust" => :build
