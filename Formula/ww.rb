@@ -1,5 +1,5 @@
 class Ww < Formula
-  desc "ww command"
+  desc "Jujutsu workspace wrapper"
   homepage "https://github.com/omihirofumi/ww"
   url "https://github.com/omihirofumi/ww/archive/refs/tags/v0.13.0.tar.gz"
   sha256 "f305e2a8bbc978f94421696d3d85cdb1d0726f06c24dba864bcc3ff6765e805d"

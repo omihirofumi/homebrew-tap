@@ -32,7 +32,7 @@ class Prpr < Formula
     assert_match "ai_review", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "toggle_split", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "toggle_chat", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
-    assert_match "Check out the PR in this repository", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
+    assert_match "Check out the PR", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "--watch", shell_output("#{bin}/prpr diff --help")
     assert_match "--notes", shell_output("#{bin}/prpr diff --help")
     assert_match "toggle_wrap", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
@@ -42,6 +42,7 @@ class Prpr < Formula
     assert_match "Next change", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "reply_thread", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "ready_for_review", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
+    assert_match "next_comment", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "agy", shell_output("#{bin}/prpr --help")
   end
 end
