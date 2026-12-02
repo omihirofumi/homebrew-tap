@@ -1,8 +1,8 @@
 class Prpr < Formula
   desc "Review GitHub PRs and local Jujutsu changes"
   homepage "https://github.com/omihirofumi/prpr"
-  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "f1f22cee6cb721d3916c6a7edd54ca4ac64a133fda22cd18e220d60bfc7ed81c"
+  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.30.0.tar.gz"
+  sha256 "66636cf87a0cf330f126b4638cf300d3415dc586f3a33b64474ba625a671c73b"
   license "MIT"
 
   depends_on "rust" => :build
@@ -43,6 +43,7 @@ class Prpr < Formula
     assert_match "reply_thread", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "ready_for_review", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "next_comment", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
+    assert_match "workspace_shell", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
     assert_match "agy", shell_output("#{bin}/prpr --help")
   end
 end
