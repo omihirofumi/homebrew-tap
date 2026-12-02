@@ -1,8 +1,8 @@
 class Prpr < Formula
   desc "Review GitHub PRs and local Jujutsu changes"
   homepage "https://github.com/omihirofumi/prpr"
-  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.31.0.tar.gz"
-  sha256 "347f9458bb7678f503032ae3009f399a6907fa1b1d4bfa505028ab2ec7194bad"
+  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.32.0.tar.gz"
+  sha256 "1f4521cb0cd1b50d3043552d97d7ad026c3d8bf0474a89161205b9cafb8aac77"
   license "MIT"
 
   depends_on "rust" => :build
@@ -47,5 +47,6 @@ class Prpr < Formula
     assert_match "agy", shell_output("#{bin}/prpr --help")
     (testpath/"config.toml").write "[workspace]\nroot = \"..\"\n"
     assert_match "[keybindings]", shell_output("#{bin}/prpr --config config.toml --print-keybindings")
+    assert_match "latest commit", shell_output("#{bin}/prpr sync --help")
   end
 end
