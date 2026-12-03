@@ -1,8 +1,8 @@
 class Prpr < Formula
   desc "Review GitHub PRs and local Jujutsu changes"
   homepage "https://github.com/omihirofumi/prpr"
-  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.34.1.tar.gz"
-  sha256 "4f57f8c99292ca259fdf40369ab0b5b4fa6d794f80440ade1b3db73924d3a837"
+  url "https://github.com/omihirofumi/prpr/archive/refs/tags/v0.35.0.tar.gz"
+  sha256 "50b7f84ba7e91d2c42da78932c15822edd2e9341262e01ad04905457123c1417"
   license "MIT"
 
   depends_on "rust" => :build
@@ -51,5 +51,8 @@ class Prpr < Formula
     (testpath/"shared.toml").write "[workspace]\nrepository = \"current\"\n"
     assert_match "[keybindings]", shell_output("#{bin}/prpr --config shared.toml --print-keybindings")
     assert_match "Quit to a shell", shell_output("#{bin}/prpr --config /dev/null --print-keybindings")
+    (testpath/"theme.toml").write "[theme]\naddition = \"#24442e\"\n"
+    assert_match "[keybindings]", shell_output("#{bin}/prpr --config theme.toml --print-keybindings")
+    assert_match "--cwd-file", shell_output("#{bin}/prpr init zsh")
   end
 end
